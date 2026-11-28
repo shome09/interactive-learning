@@ -12,6 +12,7 @@ A curated list of interactive, visual learning sites hosted on `*.vercel.app`, c
 | [AckLab](https://acklab.vercel.app/) | OSI, addressing, subnetting, routing; TCP handshake, OSI and DNS visualizers (some labs still locked) |
 | [LearnVisual – Computer Networks](https://learn-visual.vercel.app/computer-networks) | OSI/TCP-IP layers, encapsulation, IP routing, TCP/UDP, ARP, DNS |
 | [CS Visual Lab – OSI module](https://cs-visual-lab.vercel.app/modules/8-1-osi) | Animated data encapsulation through the OSI and TCP/IP stacks |
+| [Protocol-Explorer](https://protocol-explorer-alpha.vercel.app/) | Animated protocol Explorer |
 
 ## Data Structures & Algorithms
 
