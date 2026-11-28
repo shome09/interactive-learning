@@ -44,6 +44,7 @@ A curated list of interactive, visual learning sites hosted on `*.vercel.app`, c
 | [ViT Explainer](https://vit-explainer.vercel.app/) | Vision Transformer inference, from patch tokenization to classification (research project) |
 | [RAG Workbench](https://rag-workbench.vercel.app/) | Chunking, embedding, retrieval and generation stages of a RAG pipeline |
 | [CoViz](https://covizdemo.vercel.app/) | Neural network demo (requires WebGPU) |
+| [AiAtlas](https://aiatlas.codefirsttech.ai/) | Learn AI in interactive way |
 
 ## General CS (OS, databases, more)
 
@@ -53,6 +54,7 @@ A curated list of interactive, visual learning sites hosted on `*.vercel.app`, c
 | [OS Concepts Visualizer](https://os-emulator.vercel.app/) | Operating system algorithms and concepts, from booting onward |
 | [OS for Everybody](https://os-for-everybody.vercel.app/) | CPU scheduling and OS concepts with simulations |
 | [Scheduling Algorithm Simulator](https://scheduling-algorithm-ashen.vercel.app/) | CPU scheduling with Gantt charts and metrics |
+| [Technical Handbook](https://www.techinterviewhandbook.org/) | Technical Handbook Quick Interview Guide|
 
 ## Honorable mentions (not on Vercel)
 
