@@ -28,6 +28,7 @@ A curated list of interactive, visual learning sites hosted on `*.vercel.app`, c
 | [Visualizer](https://visualizer-iota.vercel.app) | Sorting and pathfinding algorithms |
 | [Algorithm Visualizations](https://algorithm-visualizations-benjaminjohnson2204.vercel.app/) | Step-by-step algorithm animations |
 | [DSA Visualizer](https://dsa-4020-4042-4038.vercel.app) | Sorting and searching on arrays and linked lists |
+| [byte sized Algo visualizer](https://byte-sized-algorithms.vercel.app/#/big-o/1) | Understand how algorithms work |
 
 ## System Design
 
